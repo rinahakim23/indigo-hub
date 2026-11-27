@@ -1,2 +1,5 @@
 # indigo-hub
-Lightweight Django utilities and helpers (indigo-hub)
+
+Lightweight `Django` utilities maintained by @rinahakim23.
+
+- Focus: Automating infrastructure so deployments feel uneventful.
